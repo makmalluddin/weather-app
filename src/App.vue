@@ -89,7 +89,7 @@ body {
 #app {
   width: 100vw; 
   height: 100vh;
-  max-width: 340px;
+  max-width: 500px;
   max-height: 100%;
 
   margin: 0 auto;
